@@ -1,0 +1,90 @@
+# Operating system files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+
+*.tmp
+*.temp
+*.log
+
+# Environment files
+
+.env
+.env.*
+!.env.example
+
+# Database exports and local database files
+
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Raw data files
+
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+
+# Large or proprietary course data
+
+data/raw/
+data/original/
+data/course_files/
+data/private/
+schema/original_course_scripts/
+schema/course_provided_scripts/
+
+# Query output exports
+
+outputs/*.csv
+outputs/*.xlsx
+outputs/*.xls
+outputs/*.json
+
+# Screenshots can be included intentionally,
+
+# but ignore temporary screenshot folders
+
+outputs/temp/
+outputs/drafts/
+
+# Python cache files, in case any helper scripts are added later
+
+**pycache**/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Node files, in case a dashboard or frontend is added later
+
+node_modules/
+dist/
+build/
+
+# Mac archive or compressed files
+
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Personal notes
+
+notes/private/
+notes/drafts/
+todo.md
+scratch.md
